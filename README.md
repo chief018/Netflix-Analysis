@@ -1,5 +1,5 @@
 # FRAME INDEX
-Netflix catalogue analytics, Auspify Technologies Business Analytics internship.
+Netflix catalogue analytics, Business Analytics internship project.
 Author: Mohamed Saajidh M.
 
 ## Run
